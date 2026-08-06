@@ -6,13 +6,6 @@ A professional-grade RAG (Retrieval-Augmented Generation) agent for cryptocurren
 
 The AI Crypto Sentiment Agent simulates fetching cryptocurrency news from multiple sources, embeds documents using OpenAI's embedding models, and leverages a FAISS vector store to retrieve contextually relevant information. A large language model then analyzes sentiment and provides investment implications based on retrieved data.
 
-This is a production-ready CV project showcasing:
-- Advanced RAG pipeline architecture
-- Vector database integration
-- LLM chain orchestration
-- Structured information retrieval
-- Professional code organization
-
 ## System Architecture
 
 ```
